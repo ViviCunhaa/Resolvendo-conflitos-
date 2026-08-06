@@ -7,3 +7,8 @@ console.table(filmes);
 let filmes1 = ["Homem-Aranha", "Capitão-America", "Homem de Ferro", "Thor", "Hulk"];
 filmes1.unshift("avatar");
 console.table(filmes1);
+
+//desenvolvimento 3
+let filmes2 = ["Homem-Aranha", "Capitão-America", "Homem de Ferro", "Thor", "Hulk"];
+let filme2 = filmes2.find(filme => filme === "Thor");
+console.log(filme2);
