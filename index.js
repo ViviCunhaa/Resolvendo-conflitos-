@@ -14,3 +14,8 @@ let filmes3 = ['Homem-Aranha', 'Batman', 'Vingadores', 'Mulher-Maravilha', 'Capi
 let filmesFiltrados = filmes3.filter((filme) => filme !== 'Capitão America');
 console.table(filmesFiltrados);
 
+// Inverter a ordem do array utilizando:
+let filmes4 = ['Homem-Aranha', 'Batman', 'Vingadores', 'Mulher-Maravilha', 'Capitão America'];
+filmes4.reverse();
+console.table(filmes4);
+
