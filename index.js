@@ -12,3 +12,8 @@ console.table(filmes1);
 let filmes2 = ["Homem-Aranha", "Capitão-America", "Homem de Ferro", "Thor", "Hulk"];
 let filme2 = filmes2.find(filme => filme === "Thor");
 console.log(filme2);
+
+//desenvolvimento 4
+filmes.sort();
+console.table(filmes);
+
